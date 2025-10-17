@@ -1,0 +1,94 @@
+@import url('https://fonts.cdnfonts.com/css/bm-space');
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url('https://db.onlinewebfonts.com/c/95baeeb6569675b98035b8d3b4d95657?family=B');
+@import url('https://db.onlinewebfonts.com/c/a1064a651347180bcb010c3673903bff?family=D');
+@import url('https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e6e9f0;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #2e3b78;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 22px;
+  box-shadow: 0 4px 10px rgba(46, 59, 120, 0.5);
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h1{
+    font-family: 'BM Space', sans-serif;
+    font-size: 2.5em;
+}
+h2,
+h3 {
+  color: #2e3b78;
+  font-family: 'Arsenal', sans-serif;
+}
+p{
+  font-family: "Poppins",sans-serif;
+}
+
+ul {
+  margin: 1rem 0;
+  padding-left: 1.2rem;
+  font-family: "Poppins",sans-serif;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background-color: rgba(46, 59, 120, 0.2);
+  border-radius: 22px;
+  box-shadow: 0 2px 6px rgba(46, 59, 120, 0.5);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+    position: relative;
+  width: 100%;
+  max-width: 150px;
+  height: 180px;
+  object-fit: cover;
+  justify-self: center;
+  border-radius: 22px;
+  margin-bottom: 0.8rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #2e3b78;
+  color: white;
+  margin-top: 2rem;
+}
